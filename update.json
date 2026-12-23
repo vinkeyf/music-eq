@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.1.9",
-  "notes": "Intro baru, stereo notifikasi lebih halus, ucapan Natal & Tahun Baru, notifikasi update.",
+  "versionCode": 13,
+  "versionName": "0.1.11",
+  "notes": "Kenali lagu seperti Shazam (logo iblis) + tile Quick Settings, visualizer notifikasi bereaksi pada kick/snare/bass, salju tidak menutupi layar, intro Made with LOVE.",
   "url": "https://github.com/vinkeyf/music-eq/releases/latest"
 }
