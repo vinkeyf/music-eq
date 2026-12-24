@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.1.11",
-  "notes": "Kenali lagu seperti Shazam (logo iblis) + tile Quick Settings, visualizer notifikasi bereaksi pada kick/snare/bass, salju tidak menutupi layar, intro Made with LOVE.",
+  "versionCode": 15,
+  "versionName": "0.1.13",
+  "notes": "Dynamic Island ala iPhone dengan 10 gaya: bereaksi pada musik, telepon, pengisian daya, headphone, mode hening, preset dan pengenal lagu.",
   "url": "https://github.com/vinkeyf/music-eq/releases/latest"
 }
